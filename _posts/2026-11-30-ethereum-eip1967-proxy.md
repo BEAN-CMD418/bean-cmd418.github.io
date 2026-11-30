@@ -59,6 +59,7 @@ import "@openzeppelin/contracts/proxy/ERC1967/ERC1967Proxy.sol";
 <ul>
 <li><a href="https://eips.ethereum.org/EIPS/eip-1967">ERC-1967: Proxy Storage Slots</a></li>
 <li><a href="https://etherscan.io/token/0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48#code">USDC Token</a></li>
+<li><a href="https://docs.openzeppelin.com/contracts/5.x/api/proxy">OpenZeppelin Contracts 5.x – Proxy</a></li>
 </ul>
 </div>
 
