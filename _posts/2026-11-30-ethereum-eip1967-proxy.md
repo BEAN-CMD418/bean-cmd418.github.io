@@ -31,7 +31,7 @@ Implementation에 주소가 저장되고 `delegatecall`을 이용해 함수 실�
 
 ## OpenZeppelin을 통한 ERC-1967 구현 코드
 
-### [ERC1967Utils](https://docs.openzeppelin.com/contracts/5.x/api/proxy#erc1967utils)
+<h3><a href="https://docs.openzeppelin.com/contracts/5.x/api/proxy#erc1967utils" style="color: #000; text-decoration: none;">ERC1967Utils</a></h3>
 
 &nbsp;&nbsp;ERC1967Utils는 ERC-1967에서 정의한 Storage Slot에 접근하고 값을 변경하기 위한 내부 함수를 제공하는 라이브러리이다.
 
@@ -45,7 +45,7 @@ import "@openzeppelin/contracts/proxy/ERC1967/ERC1967Utils.sol";
 - `changeAdmin()`: 프록시의 Admin 주소를 변경한다.
 - `getBeacon()`: 현재 Beacon 주소를 반환한다.
 
-### [ERC1967Proxy](https://docs.openzeppelin.com/contracts/5.x/api/proxy#erc1967proxy)
+<h3><a href="https://docs.openzeppelin.com/contracts/5.x/api/proxy#erc1967proxy" style="color: #000; text-decoration: none;">ERC1967Proxy</a></h3>
 
 &nbsp;&nbsp;ERC1967Proxy는 ERC-1967에서 정의한 Storage Slot을 사용하며, 외부에서 전달된 함수 호출을 Implementation으로 전달하는 프록시 컨트랙트이다. 생성자에서 Implementation 주소와 초기화 데이터를 전달받으며, 초기화 데이터가 존재하면 `delegatecall`을 통해 Implementation의 함수를 실행한다.
 
