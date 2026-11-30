@@ -29,6 +29,30 @@ Implementation에 주소가 저장되고 `delegatecall`을 이용해 함수 실�
 &nbsp;&nbsp;어떤 사용자가 프록시 컨트랙트의 주소를 Etherscan에서 검색했을 때 실제 함수가 Implementation에 구현되어 있다면 사용자는 Implementation의 ABI(컨트랙트의 함수와 입력값, 반환값 등을 설명하는 인터페이스)를 이용해 컨트랙트에 상호작용해야 한다. 하지만 프록시마다 Implementation 주소를 저장하는 방식이 다르다면 블록 탐색기가 해당 주소를 알아내기 어렵다. 하지만 ERC-1967을 적용하면 블록 탐색기가 프록시의 지정된 Storage Slot을 확인하고, Implementation 주소의 저장 여부를 확인해 컨트랙트 정보를 가져온다. 따라서 사용자가 프록시를 통해 Implementation의 함수를 확인하고 실행할 수 있도록 정보를 제공한다. <br>
 &nbsp;&nbsp;USDC 컨트랙트([USDC Token](https://etherscan.io/token/0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48#code))도 실제 활용 사례로 들 수 있다.
 
+## OpenZeppelin을 통한 ERC-1967 구현 코드
+
+### [ERC1967Utils](https://docs.openzeppelin.com/contracts/5.x/api/proxy#erc1967utils)
+
+&nbsp;&nbsp;ERC1967Utils는 ERC-1967에서 정의한 Storage Slot에 접근하고 값을 변경하기 위한 내부 함수를 제공하는 라이브러리이다.
+
+```solidity
+import "@openzeppelin/contracts/proxy/ERC1967/ERC1967Utils.sol";
+```
+
+- `getImplementation()`: 현재 Implementation 주소를 반환한다.
+- `upgradeToAndCall()`: Implementation 주소를 변경하고, 필요한 경우 추가 초기화 함수를 실행한다.
+- `getAdmin()`: 현재 Admin 주소를 반환한다.
+- `changeAdmin()`: 프록시의 Admin 주소를 변경한다.
+- `getBeacon()`: 현재 Beacon 주소를 반환한다.
+
+### [ERC1967Proxy](https://docs.openzeppelin.com/contracts/5.x/api/proxy#erc1967proxy)
+
+&nbsp;&nbsp;ERC1967Proxy는 ERC-1967에서 정의한 Storage Slot을 사용하며, 외부에서 전달된 함수 호출을 Implementation으로 전달하는 프록시 컨트랙트이다. 생성자에서 Implementation 주소와 초기화 데이터를 전달받으며, 초기화 데이터가 존재하면 `delegatecall`을 통해 Implementation의 함수를 실행한다.
+
+```solidity
+import "@openzeppelin/contracts/proxy/ERC1967/ERC1967Proxy.sol";
+```
+
 ## 참고 자료
 
 <div style="border: 1px solid #d5deea; padding: 12px 14px; margin: 8px 0;">
