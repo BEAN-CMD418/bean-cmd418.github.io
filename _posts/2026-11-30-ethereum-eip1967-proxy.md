@@ -13,7 +13,7 @@ tags: [이더리움, EIP-1967, USDC, 스마트 컨트랙트, 프록시 패턴]
 
 사용자가 함수 실행을 요청하면 프록시 컨트랙트가 중계 역할을 하며 사용자 호출을 Implementation으로 전달한다.
 
-Implementation에 주소가 저장되고 'delegatecall'을 이용해 함수 실행에 필요한 코드를 현재 실행 환경에서 불러오며 실행한다. 해당 호출을 이용하면 Implementation의 코드를 실행하면서도 프록시의 저장 공간(Storage)을 사용하게 된다.
+Implementation에 주소가 저장되고 `delegatecall`을 이용해 함수 실행에 필요한 코드를 현재 실행 환경에서 불러오며 실행한다. 해당 호출을 이용하면 Implementation의 코드를 실행하면서도 프록시의 저장 공간(Storage)을 사용하게 된다.
 
 왜 이렇게 사용하는 걸까? 기존 Implementation A에 문제가 생겨 Implementation B로 교체한다고 가정해 보자. 기존 프록시 주소, 기존 사용자 데이터는 그대로 유지하고 Implementation 주소만 A에서 B로 변경한다. 즉 사용자에게 공개된 컨트랙트 주소와 기존 데이터를 유지하며 실제 실행 코드만 교체할 수 있으므로 프록시 패턴을 사용한다. 그렇다면 이 프록시 패턴을 그대로 사용하면 되지 않을까? 왜 EIP-1967을 도입한 걸까?
 
@@ -23,7 +23,7 @@ Implementation에 주소가 저장되고 'delegatecall'을 이용해 함수 실�
 
 - Logic Contract Address: 프록시가 실제로 호출을 전달할 Implementation의 주소가 저장된다.
 - Beacon Contract Address: 여러 프록시가 하나의 Implementation 주소를 공유할 수 있도록 해주는 컨트랙트인 **Beacon** 컨트랙트의 주소를 저장한다. Beacon이 관리하는 Implementation 주소를 변경하는 것만으로 여러 프록시가 사용하는 구현 코드를 한꺼번에 바꿀 수 있다는 장점이 있다.
-- Admin Address: 프록시의 Implementation 주소를 변경할 수 있는 관리자 주소이다. 변경되면 'AdminChanged' 이벤트가 발생해 변경 사실을 기록한다.
+- Admin Address: 프록시의 Implementation 주소를 변경할 수 있는 관리자 주소이다. 변경되면 `AdminChanged` 이벤트가 발생해 변경 사실을 기록한다.
 
 또한 서로 다른 프록시 구현 방식에서도 공통된 방법으로 프록시 정보를 확인할 수 있도록 하게 되었다.
 
