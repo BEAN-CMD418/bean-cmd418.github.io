@@ -2,7 +2,7 @@
 title: "Fuzzing과 Fuzzer 알아보기"
 date: 2026-12-02 00:30:00 +0900
 categories: [tech-docs]
-tags: [Fuzzing, Fuzzer, 퍼징, 소프트웨어 테스트, AFL++]
+tags: [Fuzzing, Fuzzer, AFL++]
 ---
 
 &nbsp;&nbsp;논문을 읽으며 Fuzzing과 Fuzzer이라는 단어를 꽤 본 듯하다. 근데 이것이 무엇인지 개념이 잘 잡히지 않았다. 따라서 이에 대해 조금 더 꼼꼼하게 알아보려고 한다.
@@ -16,14 +16,14 @@ tags: [Fuzzing, Fuzzer, 퍼징, 소프트웨어 테스트, AFL++]
 | 분류 기준 | 종류 | 설명 |
 |---|---|---|
 | 입력 생성 방식 | Mutation-based | 기존의 정상 입력값을 변형해 테스트 |
-| 입력 생성 방식 | Generation-based | 입력값의 구조나 규칙을 새롭게 정의하고 이에 맞춰 테스트 입력 생성 |
+| - | Generation-based | 입력값의 구조나 규칙을 새롭게 정의하고 이에 맞춰 테스트 입력 생성 |
 | 타깃 정보 활용 | Black-box | 내부를 모른 채 입출력만 확인 |
-| 타깃 정보 활용 | Grey-box | 프로그램 전체 소스 코드는 모르지만 코드 실행 정보를 활용 |
-| 타깃 정보 활용 | White-box | 심볼릭/프로그램의 소스 코드나 내부 구조를 알고 이를 활용 |
+|  | Grey-box | 프로그램 전체 소스 코드는 모르지만 코드 실행 정보를 활용 |
+|  | White-box | 심볼릭/프로그램의 소스 코드나 내부 구조를 알고 이를 활용 |
 | 입력값 탐색 | Random Fuzzing | 무작위 입력값을 생성하여 테스트 |
-| 입력값 탐색 | Evolutionary Fuzzing | 이전 테스트 결과를 바탕으로 입력값을 반복적으로 변형해 테스트 |
-| 입력값 탐색 | Differential Fuzzing | 동일한 입력을 여러 프로그램에 넣고 결과의 차이를 비교 |
-| 입력값 탐색 | Coverage-guided Fuzzing | 코드 커버리지를 확인하고 새로운 실행 경로를 탐색 |
+|  | Evolutionary Fuzzing | 이전 테스트 결과를 바탕으로 입력값을 반복적으로 변형해 테스트 |
+|  | Differential Fuzzing | 동일한 입력을 여러 프로그램에 넣고 결과의 차이를 비교 |
+|  | Coverage-guided Fuzzing | 코드 커버리지를 확인하고 새로운 실행 경로를 탐색 |
 
 ## 다양한 Fuzzer와 각각의 차이점
 
