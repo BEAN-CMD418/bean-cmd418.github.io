@@ -1054,7 +1054,7 @@ html[lang^="ko"] .post-article-body h3 {
 }
 
 
-/* Show a compact three-row tag cloud in every shared sidebar. */
+/* Show the first three tag rows by default; expand with the category-style chevron. */
 .tag-cloud .tag-list {
   display: flex;
   flex-wrap: wrap;
@@ -1068,10 +1068,14 @@ html[lang^="ko"] .post-article-body h3 {
   overflow: visible;
 }
 .tag-cloud-toggle {
-  display: inline-block;
-  margin-top: 10px;
-  color: var(--blue-deep);
-  font-size: 12px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 39px;
+  margin: 0 0 8px;
+  padding: 7px 5px;
+  color: var(--ink);
+  font-size: 16px;
   font-weight: 700;
   cursor: pointer;
   list-style: none;
@@ -1079,13 +1083,16 @@ html[lang^="ko"] .post-article-body h3 {
 .tag-cloud-toggle::-webkit-details-marker {
   display: none;
 }
-.tag-cloud-toggle::after {
-  content: "⌄";
-  display: inline-block;
-  margin-left: 5px;
-  transition: transform .18s ease;
+.tag-cloud-toggle .category-chevron {
+  width: 15px;
+  height: 15px;
+  margin-left: auto;
+  fill: none;
+  stroke: #657487;
+  stroke-width: 1.7;
+  transition: transform .28s cubic-bezier(.22,.61,.36,1);
 }
-.tag-cloud[open] .tag-cloud-toggle::after {
+.tag-cloud[open] .tag-cloud-toggle .category-chevron {
   transform: rotate(180deg);
 }
 .tag-cloud-less,
@@ -1094,4 +1101,9 @@ html[lang^="ko"] .post-article-body h3 {
 }
 .tag-cloud[open] .tag-cloud-less {
   display: inline;
+}
+@media (max-width: 680px) {
+  .tag-cloud-toggle {
+    font-size: 15px;
+  }
 }
