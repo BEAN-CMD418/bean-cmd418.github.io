@@ -1054,29 +1054,32 @@ html[lang^="ko"] .post-article-body h3 {
 }
 
 
-/* Show the first three tag rows by default; expand with the category-style chevron. */
+/* Show nine tags by default; reveal the rest with the category-style chevron. */
+.tag-cloud {
+  display: flex;
+  flex-direction: column;
+}
 .tag-cloud .tag-list {
+  order: 1;
   display: flex;
   flex-wrap: wrap;
   align-content: flex-start;
   gap: 7px;
-  max-height: 105px;
-  overflow: hidden;
 }
-.tag-cloud[open] .tag-list {
-  max-height: none;
-  overflow: visible;
+.tag-cloud .tag-chip:nth-child(n + 10) {
+  display: none;
+}
+.tag-cloud[open] .tag-chip:nth-child(n + 10) {
+  display: inline-block;
 }
 .tag-cloud-toggle {
+  order: 2;
   display: flex;
   align-items: center;
-  gap: 12px;
-  min-height: 39px;
-  margin: 0 0 8px;
-  padding: 7px 5px;
-  color: var(--ink);
-  font-size: 16px;
-  font-weight: 700;
+  justify-content: flex-end;
+  min-height: 24px;
+  margin: 6px 0 0;
+  padding: 2px 5px;
   cursor: pointer;
   list-style: none;
 }
@@ -1086,7 +1089,6 @@ html[lang^="ko"] .post-article-body h3 {
 .tag-cloud-toggle .category-chevron {
   width: 15px;
   height: 15px;
-  margin-left: auto;
   fill: none;
   stroke: #657487;
   stroke-width: 1.7;
@@ -1094,16 +1096,4 @@ html[lang^="ko"] .post-article-body h3 {
 }
 .tag-cloud[open] .tag-cloud-toggle .category-chevron {
   transform: rotate(180deg);
-}
-.tag-cloud-less,
-.tag-cloud[open] .tag-cloud-more {
-  display: none;
-}
-.tag-cloud[open] .tag-cloud-less {
-  display: inline;
-}
-@media (max-width: 680px) {
-  .tag-cloud-toggle {
-    font-size: 15px;
-  }
 }
