@@ -5,25 +5,23 @@ layout: default
   {% include blog-sidebar.html hide_profile=true %}
   <article class="post-article">
     <a class="post-category-back-link" href="{{ '/categories/' | relative_url }}">&lt; Categories</a>
-    {% assign post_category = page.categories | first %}
-    {% assign category_label = post_category | replace: '-', ' ' | capitalize %}
-    {% assign category_url = nil %}
-    {% for category in site.data.categories %}
-      {% if category.slug == post_category %}
-        {% assign category_label = category.title %}
-        {% assign category_url = category.url %}
-      {% endif %}
-    {% endfor %}
-
     <header class="post-article-header">
       <div class="post-article-meta">
-        {% if post_category %}
+        {% for post_category in page.categories %}
+          {% assign category_label = post_category | replace: '-', ' ' | capitalize %}
+          {% assign category_url = nil %}
+          {% for category in site.data.categories %}
+            {% if category.slug == post_category %}
+              {% assign category_label = category.title %}
+              {% assign category_url = category.url %}
+            {% endif %}
+          {% endfor %}
           {% if category_url %}
             <a class="post-category" href="{{ category_url | relative_url }}">{{ category_label }}</a>
           {% else %}
             <span class="post-category">{{ category_label }}</span>
           {% endif %}
-        {% endif %}
+        {% endfor %}
         <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%Y.%m.%d' }}</time>
       </div>
       <h1 class="post-article-title">{{ page.title }}</h1>
