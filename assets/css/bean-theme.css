@@ -1034,3 +1034,21 @@ html[lang^="ko"] .post-article-body h3 {
   }
 }
 
+
+
+/* Keep multiple category labels on a single line in post lists and post headers. */
+.post-category-list {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+.post-category {
+  flex: 0 0 auto;
+  max-width: none;
+  white-space: nowrap;
+}
+.post-article-meta {
+  flex-wrap: nowrap;
+}
