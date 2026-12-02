@@ -1069,7 +1069,7 @@ html[lang^="ko"] .post-article-body h3 {
 .tag-cloud .tag-chip:nth-child(n + 10) {
   display: none;
 }
-.tag-cloud[open] .tag-chip:nth-child(n + 10) {
+.tag-cloud.expanded .tag-chip:nth-child(n + 10) {
   display: inline-block;
 }
 .tag-cloud-toggle {
@@ -1094,6 +1094,6 @@ html[lang^="ko"] .post-article-body h3 {
   stroke-width: 1.7;
   transition: transform .28s cubic-bezier(.22,.61,.36,1);
 }
-.tag-cloud[open] .tag-cloud-toggle .category-chevron {
+.tag-cloud.expanded .tag-cloud-toggle .category-chevron {
   transform: rotate(180deg);
 }
