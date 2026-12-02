@@ -34,7 +34,7 @@
       Tags
     </h2>
     {% assign all_tags = site.tags | sort %}
-    <details class="tag-cloud">
+    <details class="tag-cloud" open>
       {% if all_tags.size > 9 %}
         <summary class="tag-cloud-toggle" aria-label="태그 더 보기">
           <svg class="category-chevron" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 6 5 5 5-5"></path></svg>
