@@ -902,3 +902,86 @@ html[lang^="ko"] .post-article-body h3 {
 .post-article-body .highlight .nx {
   color: #24292f;
 }
+
+
+/* Inline code should remain visibly distinct in rendered post paragraphs and lists. */
+.post-article-body p code,
+.post-article-body li code {
+  display: inline;
+  padding: .15em .4em;
+  border-radius: 4px;
+  background: #f0f1f2;
+  color: #24292f;
+  font-family: "Nanum Gothic Coding", monospace;
+  font-size: .9em;
+  overflow-wrap: anywhere;
+}
+
+/* Click-to-zoom image viewer for post images. */
+.post-image-zoom {
+  cursor: zoom-in;
+  transition: box-shadow .18s ease, transform .18s ease;
+}
+.post-image-zoom:hover {
+  box-shadow: 0 3px 14px rgba(32, 58, 89, .14);
+}
+.image-lightbox {
+  position: fixed;
+  z-index: 9999;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 56px 28px 28px;
+  background: rgba(15, 23, 32, .88);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity .18s ease, visibility .18s ease;
+}
+.image-lightbox.is-open {
+  opacity: 1;
+  visibility: visible;
+}
+.image-lightbox img {
+  display: block;
+  max-width: min(94vw, 1500px);
+  max-height: 88vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 5px;
+  box-shadow: 0 12px 50px rgba(0, 0, 0, .28);
+}
+.image-lightbox-close {
+  position: absolute;
+  top: 16px;
+  right: 22px;
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border: 1px solid rgba(255,255,255,.35);
+  border-radius: 50%;
+  background: rgba(255,255,255,.12);
+  color: #fff;
+  font-size: 28px;
+  line-height: 1;
+  cursor: pointer;
+}
+.image-lightbox-close:hover { background: rgba(255,255,255,.22); }
+.image-lightbox-caption {
+  position: absolute;
+  bottom: 12px;
+  left: 16px;
+  right: 16px;
+  color: rgba(255,255,255,.82);
+  text-align: center;
+  font-size: 12px;
+}
+@media (max-width: 680px) {
+  .image-lightbox { padding: 58px 12px 34px; }
+  .image-lightbox img { max-width: 96vw; max-height: 84vh; }
+  .image-lightbox-close { top: 10px; right: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .image-lightbox, .post-image-zoom { transition: none; }
+}
