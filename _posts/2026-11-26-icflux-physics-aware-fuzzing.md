@@ -24,6 +24,7 @@ tags: [ICS, Fuzzing, Fuzzer, Industrial Control Systems, 논문 리뷰]
 
 ---
 
+<div style="border: 1px solid #aeb8c2; overflow: hidden;">
 <table style="width: 100%; border-collapse: collapse; border: 1px solid #aeb8c2;">
   <thead>
     <tr style="background-color: #f2f5f8;">
@@ -50,6 +51,7 @@ tags: [ICS, Fuzzing, Fuzzer, Industrial Control Systems, 논문 리뷰]
     </tr>
   </tbody>
 </table>
+</div>
 
 ## 3. 실험 결과와 성과
 &nbsp;&nbsp;연구진은 ICSFlux를 6개 산업 분야의 11개 제어 장치에 적용했다. 화학 공장, 수처리 시설, 담수화 시스템, 전력망, UAV(무인 항공기) 등을 테스트 환경으로 설정했다. <br>
