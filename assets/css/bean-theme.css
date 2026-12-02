@@ -164,7 +164,7 @@ button, input { font: inherit; }
 .post-row-no-image { grid-template-columns: minmax(0, 1fr); }
 .post-main { min-width: 0; }
 .post-meta-line { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 1px 0 9px; }
-.post-category { display: inline-block; max-width: 75%; padding: 3px 9px; border-radius: 3px; background: var(--blue-soft); color: var(--blue-deep); font-size: 11px; font-weight: 700; text-transform: uppercase; }
+.post-category { display: inline-block; max-width: 75%; padding: 3px 9px; border-radius: 3px; background: var(--blue-soft); color: var(--blue-deep); font-size: 11px; font-weight: 700; text-transform: none; }
 .post-meta-line time { color: var(--muted); font-size: 11px; white-space: nowrap; }
 .post-main h3 { margin: 0 0 5px; color: var(--ink); font-size: 18px; line-height: 1.4; font-weight: 800; transition: color .15s ease; }
 .post-main p { margin: 0; color: #647286; font-size: 13px; line-height: 1.65; }
