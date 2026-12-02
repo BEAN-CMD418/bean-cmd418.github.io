@@ -43,7 +43,7 @@ tags: [Fuzzing, Fuzzer, AFL++]
 &nbsp;&nbsp;입력값의 길이가 8바이트를 초과하면 `abort()`를 호출해서 비정상적으로 종료하도록 만들었다. C에서 `abort()` 함수는 `SIGABRT` 시그널을 발생시켜 프로그램을 비정상적으로 종료시키는 역할을 한다.
 
 ![seed 생성 및 실행](/assets/images/posts/fuzzing-and-fuzzer/02_seed.png)
-&nbsp;&nbsp;fuzzing을 진행하기 이전 fuzzing에 사용할 초기 입력 데이터인 seed를 생성했다. `hello`가 5byte라서 `Input length: 5`로 코드에 맞춰서 잘 출력되었다.
+&nbsp;&nbsp;Fuzzing을 진행하기 이전 fuzzing에 사용할 초기 입력 데이터인 seed를 생성했다. `hello`가 5byte라서 `Input length: 5`로 코드에 맞춰서 잘 출력되었다.
 
 ![AFL++ fuzzing 실행](/assets/images/posts/fuzzing-and-fuzzer/03_realfuzzing.png)
 &nbsp;&nbsp;AFL++ fuzzing을 실행했다. seed 입력을 기반으로 수행했고, 입력 변형을 통해 크래시를 탐색했다.
