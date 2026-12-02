@@ -24,11 +24,20 @@ tags: [ICS, Fuzzing, Fuzzer, Industrial Control Systems, 논문 리뷰]
 
 ---
 
-| 용어 | 역할 | 내용 |
-|---|---|---|
-| **CDC** | 인과관계 추출 | 명령을 바꾸면 어떤 물리적 변화가 발생하는지 파악 |
-| **CEG** | 인과관계 그래프 구성 | 위험 상태에 도달하기까지의 과정을 역으로 추적 |
-| **CPSS** | 탐색 공간 구성 | 물리적으로 가능한 상태들을 정리하고 탐색 범위를 제한 |
+<table>
+<thead>
+<tr>
+<th style="padding-top: 4px; padding-bottom: 4px;">용어</th>
+<th style="padding-top: 4px; padding-bottom: 4px;">역할</th>
+<th style="padding-top: 4px; padding-bottom: 4px;">내용</th>
+</tr>
+</thead>
+<tbody>
+<tr><td><strong>CDC</strong></td><td>인과관계 추출</td><td>명령을 바꾸면 어떤 물리적 변화가 발생하는지 파악</td></tr>
+<tr><td><strong>CEG</strong></td><td>인과관계 그래프 구성</td><td>위험 상태에 도달하기까지의 과정을 역으로 추적</td></tr>
+<tr><td><strong>CPSS</strong></td><td>탐색 공간 구성</td><td>물리적으로 가능한 상태들을 정리하고 탐색 범위를 제한</td></tr>
+</tbody>
+</table>
 
 ## 3. 실험 결과와 성과
 &nbsp;&nbsp;연구진은 ICSFlux를 6개 산업 분야의 11개 제어 장치에 적용했다. 화학 공장, 수처리 시설, 담수화 시스템, 전력망, UAV(무인 항공기) 등을 테스트 환경으로 설정했다. <br>
