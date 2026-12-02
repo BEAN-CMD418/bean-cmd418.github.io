@@ -1,8 +1,8 @@
 ---
-title: "Fuzzing the Physical Space: Physics-Aware Testing of Black-Box Industrial Control Systems | 논문 리뷰"
+title: "Fuzzing the Physical Space: Physics-Aware Testing of Black-Box Industrial Control Systems 논문 리뷰"
 date: 2026-11-26 00:00:00 +0900
 categories: [research]
-tags: [ICS, Fuzzing, Industrial Control Systems]
+tags: [ICS, Fuzzing, Fuzzer, Industrial Control Systems, 논문 리뷰]
 ---
 
 ## 1. 기존 연구에 대한 한계
