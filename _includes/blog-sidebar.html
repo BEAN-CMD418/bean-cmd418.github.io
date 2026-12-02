@@ -33,15 +33,20 @@
       <svg class="heading-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13 11 22 2 13V4h9z"></path><circle cx="7" cy="9" r="1.3"></circle></svg>
       Tags
     </h2>
-    <div class="tag-list" id="tag-list">
-      {% assign all_tags = site.tags | sort %}
-      {% for tag in all_tags limit: 18 %}
-        <button class="tag-chip" type="button" data-tag="{{ tag[0] | escape }}">#{{ tag[0] }}</button>
-      {% endfor %}
-      {% if all_tags.size == 0 %}
-        <span class="muted-note">게시글에 태그를 추가하면 여기에 표시됩니다.</span>
+    {% assign all_tags = site.tags | sort %}
+    <details class="tag-cloud">
+      <div class="tag-list" id="tag-list">
+        {% for tag in all_tags %}
+          <button class="tag-chip" type="button" data-tag="{{ tag[0] | escape }}">#{{ tag[0] }}</button>
+        {% endfor %}
+        {% if all_tags.size == 0 %}
+          <span class="muted-note">게시글에 태그를 추가하면 여기에 표시됩니다.</span>
+        {% endif %}
+      </div>
+      {% if all_tags.size > 0 %}
+        <summary class="tag-cloud-toggle"><span class="tag-cloud-more">더 보기</span><span class="tag-cloud-less">접기</span></summary>
       {% endif %}
-    </div>
+    </details>
   </section>
 
   <section class="sidebar-section category-section">
