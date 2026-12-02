@@ -27,15 +27,15 @@ tags: [ICS, Fuzzing, Fuzzer, Industrial Control Systems, 논문 리뷰]
 <table>
 <thead>
 <tr>
-<th style="padding-top: 4px; padding-bottom: 4px;">용어</th>
+<th style="padding-top: 4px; padding-bottom: 4px; text-align: center;">용어</th>
 <th style="padding-top: 4px; padding-bottom: 4px;">역할</th>
 <th style="padding-top: 4px; padding-bottom: 4px;">내용</th>
 </tr>
 </thead>
 <tbody>
-<tr><td><strong>CDC</strong></td><td>인과관계 추출</td><td>명령을 바꾸면 어떤 물리적 변화가 발생하는지 파악</td></tr>
-<tr><td><strong>CEG</strong></td><td>인과관계 그래프 구성</td><td>위험 상태에 도달하기까지의 과정을 역으로 추적</td></tr>
-<tr><td><strong>CPSS</strong></td><td>탐색 공간 구성</td><td>물리적으로 가능한 상태들을 정리하고 탐색 범위를 제한</td></tr>
+<tr><td style="text-align: center;"><strong>CDC</strong></td><td>인과관계 추출</td><td>명령을 바꾸면 어떤 물리적 변화가 발생하는지 파악</td></tr>
+<tr><td style="text-align: center;"><strong>CEG</strong></td><td>인과관계 그래프 구성</td><td>위험 상태에 도달하기까지의 과정을 역으로 추적</td></tr>
+<tr><td style="text-align: center;"><strong>CPSS</strong></td><td>탐색 공간 구성</td><td>물리적으로 가능한 상태들을 정리하고 탐색 범위를 제한</td></tr>
 </tbody>
 </table>
 
