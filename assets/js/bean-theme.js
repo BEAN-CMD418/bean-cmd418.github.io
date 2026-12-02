@@ -73,11 +73,9 @@
     });
   }
 
-  // Click a post image to open it in a full-screen zoom viewer.
-  const postBody = document.querySelector(".post-article-body");
-  if (postBody) {
-    const zoomImages = Array.from(postBody.querySelectorAll("img"));
-    if (zoomImages.length) {
+  // Click any image in the main page content to open it in a full-screen zoom viewer.
+  const zoomImages = Array.from(document.querySelectorAll("main img"));
+  if (zoomImages.length) {
       const lightbox = document.createElement("div");
       lightbox.className = "image-lightbox";
       lightbox.setAttribute("role", "dialog");
@@ -134,7 +132,6 @@
           closeLightbox();
         }
       });
-    }
   }
 
 
