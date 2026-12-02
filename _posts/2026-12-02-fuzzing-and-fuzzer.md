@@ -35,3 +35,28 @@ tags: [Fuzzing, Fuzzer, AFL++]
 | Syzkaller | 운영체제 커널 | 시스템 콜 기반 테스트 |
 
 ## AFL++ 이용해서 실습해보기
+
+
+Windows PowerShell을 이용해 WSL 환경을 구성하고 Ubuntu를 설치했다. 이후 Ubuntu 환경에서 AFL++를 설치했다. 앞서 살펴본 것과 같이 AFL++은 C와 C++에서 fuzzing을 할 수 있기에 C파일을 만들었다.
+
+![C 파일 작성]( /assets/images/posts/fuzzing-and-fuzzer/01_cfile.png )
+
+입력값의 길이가 8바이트를 초과하면 'abort()'를 호출해서 비정상적으로 종료하도록 만들었다. C에서 'abort()' 함수는 'SIGABRT' 시그널을 발생시켜 프로그램을 비정상적으로 종료시키는 역할을 한다.
+
+![Seed 생성 및 실행]( /assets/images/posts/fuzzing-and-fuzzer/02_seed.png )
+
+fuzzing을 진행하기 이전 fuzzing에 사용할 초기 입력 데이터인 seed를 생성했다. 'hello'가 5byte라서 'Input length: 5'로 코드에 맞춰서 잘 출력되었다.
+
+![AFL++ 퍼징 실행]( /assets/images/posts/fuzzing-and-fuzzer/03_realfuzzing.png )
+
+AFL++ fuzzing을 실행했다. seed 입력을 기반으로 수행했고, 입력 변형을 통해 크래시를 탐색했다.
+
+![Fuzzing 결과]( /assets/images/posts/fuzzing-and-fuzzer/04_fuzzingresult.png )
+
+AFL++가 SIGABRT(6)를 발생시키는 크래시 입력을 발견해 저장한 결과이다. fuzzing 시작 이후 약 480ms에 발견했다.
+
+![xxd로 확인한 크래시 입력 데이터]( /assets/images/posts/fuzzing-and-fuzzer/05_xxdoutput.png )
+
+xxd 명령어를 사용해 AFL++가 저장한 크래시 입력 데이터를 확인했다. 이를 통해 내가 초기에 입력한 값인 'hello'를 변형해 크래시를 유발하는 입력 데이터가 만들어졌음을 확인할 수 있었다.
+
+Fuzzing을 실제로 해보면서 개념에 대해 조금 더 잘 이해한 것 같다. Windows Powershell을 이용해 이런 작업이 가능하다니 신기했다.
