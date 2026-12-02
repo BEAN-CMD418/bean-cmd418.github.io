@@ -135,6 +135,16 @@
   }
 
 
+  // Keep the tag list visible while using a custom expand/collapse state.
+  const tagCloud = document.querySelector(".tag-cloud");
+  const tagToggle = tagCloud && tagCloud.querySelector(".tag-cloud-toggle");
+  if (tagCloud && tagToggle) {
+    tagToggle.addEventListener("click", (event) => {
+      event.preventDefault();
+      tagCloud.classList.toggle("expanded");
+    });
+  }
+
   const input = document.getElementById("post-search");
   const list = document.getElementById("post-list");
   const status = document.getElementById("search-status");
