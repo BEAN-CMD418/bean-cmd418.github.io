@@ -69,7 +69,7 @@ tags: [ICS, Fuzzing, Fuzzer, Industrial Control Systems, 논문 리뷰]
 
 &nbsp;&nbsp;하드웨어 보안에 관해 이외에도 어떤 위협이 존재하는지 궁금해져서 찾아보았다. **Fault Injection**으로 전압이나 클럭 등의 변화를 이용해 하드웨어의 정상적인 연산을 방해하는 기법이 존재함을 알게 됐다. 또, **Hardware Trojan**은 하드웨어의 설계나 제조 과정에서부터 의도적으로 숨겨진 악성 기능을 삽입하는 기법이라는 것도 알게 됐다. 이와 관련한 논문도 읽어보고 싶어서 찾아보았고 **[HAMLOCK: HArdware-Model LOgically Combined attacK](https://www.usenix.org/conference/usenixsecurity26/presentation/amgain)**이라는 논문을 발견했다. 하드웨어에도 트로이 목마가 존재한다는 게 굉장히 흥미롭게 다가와서 한번 읽어보고 싶다. <br>
 &nbsp;&nbsp;이번엔 산업 제어 시스템(ICS)만 살펴봤는데 드론이나 로봇처럼 물리적 동작과 소프트웨어가 연결된 시스템에도 이와 비슷한 접근을 적용할 수 있는지 궁금해졌다. <br>
-&nbsp;&nbsp;만약 내가 연구나 프로젝트로 발전시킨다면 물탱크와 펌프를 가정한 간단한 제어 시스템을 통해 fuzzing을 해보고 싶다. 수위 센서와 펌프 제어 명령을 입력으로 설정하고 정상적인 동작 범위 안에서 센서값과 제어 명령을 조금씩 변경한다. 시간에 따른 수위 변화를 관찰하며 물리적으로 위험한 수위에 도달하는 입력 조합을 탐색한다. 또, 일반적인 무작위 퍼징과 물리적 제약 조건을 고려해 fuzzing한 결과를 비교해보고 싶다. 
+&nbsp;&nbsp;만약 내가 연구나 프로젝트로 발전시킨다면 물탱크와 펌프를 가정한 간단한 제어 시스템을 통해 fuzzing을 해보고 싶다. 먼저 수위 센서와 펌프 제어 명령을 입력으로 설정하고 정상적인 동작 범위 안에서 센서값과 제어 명령을 조금씩 변경한다. 이후 시간에 따른 수위 변화를 관찰하며 물리적으로 위험한 수위에 도달하는 입력 조합을 탐색한다. 마지막으로 일반적인 무작위 퍼징과 물리적 제약 조건을 고려해 fuzzing한 결과를 비교해 보고 싶다. 
 
 
 
@@ -78,7 +78,8 @@ tags: [ICS, Fuzzing, Fuzzer, Industrial Control Systems, 논문 리뷰]
 <div style="border: 1px solid #d5deea; padding: 12px 14px; margin: 8px 0;">
 <ul>
 <li><a href="https://doi.org/10.1109/SP63933.2026.00178">Fuzzing the Physical Space: Physics-Aware Testing of Black-Box Industrial Control Systems</a></li>
-<li><a href="https://www.branif.com/perspectives/what-is-scada">What is SCADA?</a></li>
 <li><a href="https://bean-cmd418.github.io/bug-bounty/tech-docs/2026/12/02/fuzzing-and-fuzzer.html">Fuzzing과 Fuzzer 알아보기</a></li>
+<li><a href="https://www.branif.com/perspectives/what-is-scada">What is SCADA?</a></li>
+<li><a href="https://www.usenix.org/conference/usenixsecurity26/presentation/amgain">HAMLOCK: HArdware-Model LOgically Combined attacK</a></li>
 </ul>
 </div>
