@@ -1052,3 +1052,46 @@ html[lang^="ko"] .post-article-body h3 {
 .post-article-meta {
   flex-wrap: nowrap;
 }
+
+
+/* Show a compact three-row tag cloud in every shared sidebar. */
+.tag-cloud .tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: flex-start;
+  gap: 7px;
+  max-height: 105px;
+  overflow: hidden;
+}
+.tag-cloud[open] .tag-list {
+  max-height: none;
+  overflow: visible;
+}
+.tag-cloud-toggle {
+  display: inline-block;
+  margin-top: 10px;
+  color: var(--blue-deep);
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  list-style: none;
+}
+.tag-cloud-toggle::-webkit-details-marker {
+  display: none;
+}
+.tag-cloud-toggle::after {
+  content: "⌄";
+  display: inline-block;
+  margin-left: 5px;
+  transition: transform .18s ease;
+}
+.tag-cloud[open] .tag-cloud-toggle::after {
+  transform: rotate(180deg);
+}
+.tag-cloud-less,
+.tag-cloud[open] .tag-cloud-more {
+  display: none;
+}
+.tag-cloud[open] .tag-cloud-less {
+  display: inline;
+}
