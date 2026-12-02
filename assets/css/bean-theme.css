@@ -995,7 +995,6 @@ html[lang^="ko"] .post-article-body h3 {
   border: 1px solid #cbd8e4;
   border-radius: 7px;
   background: #fff;
-  box-shadow: 0 3px 12px rgba(32, 58, 89, .06);
   overflow: hidden;
   font-size: .94em;
 }
@@ -1003,8 +1002,8 @@ html[lang^="ko"] .post-article-body h3 {
   padding: 13px 16px;
   border-bottom: 1px solid #cbd8e4;
   background: #eaf2f9;
-  color: #24435e;
-  font-weight: 800;
+  color: inherit;
+  font-weight: inherit;
   text-align: center;
   vertical-align: middle;
 }
