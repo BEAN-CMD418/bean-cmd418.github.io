@@ -985,3 +985,53 @@ html[lang^="ko"] .post-article-body h3 {
 @media (prefers-reduced-motion: reduce) {
   .image-lightbox, .post-image-zoom { transition: none; }
 }
+
+/* Readable tables in blog posts. */
+.post-article-body table {
+  width: 100%;
+  margin: 24px auto 30px;
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1px solid #cbd8e4;
+  border-radius: 7px;
+  background: #fff;
+  box-shadow: 0 3px 12px rgba(32, 58, 89, .06);
+  overflow: hidden;
+  font-size: .94em;
+}
+.post-article-body thead th {
+  padding: 13px 16px;
+  border-bottom: 1px solid #cbd8e4;
+  background: #eaf2f9;
+  color: #24435e;
+  font-weight: 800;
+  text-align: center;
+  vertical-align: middle;
+}
+.post-article-body tbody td {
+  padding: 12px 16px;
+  border-bottom: 1px solid #e5ebf1;
+  color: #3f4d5b;
+  text-align: left;
+  vertical-align: top;
+}
+.post-article-body tbody tr:last-child td {
+  border-bottom: 0;
+}
+.post-article-body tbody tr:nth-child(even) {
+  background: #f8fafc;
+}
+.post-article-body th + th,
+.post-article-body td + td {
+  border-left: 1px solid #e5ebf1;
+}
+@media (max-width: 680px) {
+  .post-article-body table {
+    font-size: 13px;
+  }
+  .post-article-body thead th,
+  .post-article-body tbody td {
+    padding: 10px 11px;
+  }
+}
+
