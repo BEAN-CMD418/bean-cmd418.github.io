@@ -1,7 +1,7 @@
 ---
 title: "Fuzzing과 Fuzzer 알아보기"
 date: 2026-12-02 00:30:00 +0900
-categories: [tech-docs]
+categories: [tech-docs, bug-bounty]
 tags: [Fuzzing, Fuzzer, AFL++]
 ---
 
