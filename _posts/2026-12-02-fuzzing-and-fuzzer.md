@@ -5,7 +5,7 @@ categories: [tech-docs]
 tags: [Fuzzing, Fuzzer, AFL++]
 ---
 
-&nbsp;&nbsp;논문을 읽으며 Fuzzing과 Fuzzer이라는 단어를 꽤 본 듯하다. 근데 이것이 무엇인지 개념이 잘 잡히지 않았다. 따라서 이에 대해 조금 더 꼼꼼하게 알아보려고 한다.
+&nbsp;&nbsp;논문을 읽으며 Fuzzing과 Fuzzer라는 단어를 꽤 본 듯하다. 근데 이것이 무엇인지 개념이 잘 잡히지 않았다. 따라서 이에 대해 조금 더 꼼꼼하게 알아보려고 한다.
 
 ## Fuzzing이란?
 
