@@ -24,8 +24,29 @@ tags: [ICS, Fuzzing, Fuzzer, Industrial Control Systems, 논문 리뷰]
 
 ---
 
-| 용어 | 역할 | 내용 |
-|---|---|---|
-| **CDC** | 인과관계 추출 | 명령을 바꾸면 어떤 물리적 변화가 발생하는지 파악 |
-| **CEG** | 인과관계 그래프 구성 | 위험 상태에 도달하기까지의 과정을 역으로 추적 |
-| **CPSS** | 탐색 공간 구성 | 물리적으로 가능한 상태들을 정리하고 탐색 범위를 제한 |
+<table style="width: 100%; border-collapse: collapse; border: 1px solid #aeb8c2;">
+  <thead>
+    <tr style="background-color: #f2f5f8;">
+      <th style="border: 1px solid #aeb8c2; padding: 9px; text-align: center;">용어</th>
+      <th style="border: 1px solid #aeb8c2; padding: 9px;">역할</th>
+      <th style="border: 1px solid #aeb8c2; padding: 9px;">내용</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="border: 1px solid #aeb8c2; padding: 9px; text-align: center;">**CDC**</td>
+      <td style="border: 1px solid #aeb8c2; padding: 9px;">인과관계 추출</td>
+      <td style="border: 1px solid #aeb8c2; padding: 9px;">명령을 바꾸면 어떤 물리적 변화가 발생하는지 파악</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #aeb8c2; padding: 9px; text-align: center;">**CEG**</td>
+      <td style="border: 1px solid #aeb8c2; padding: 9px;">인과관계 그래프 구성</td>
+      <td style="border: 1px solid #aeb8c2; padding: 9px;">위험 상태에 도달하기까지의 과정을 역으로 추적</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #aeb8c2; padding: 9px; text-align: center;">**CPSS**</td>
+      <td style="border: 1px solid #aeb8c2; padding: 9px;">탐색 공간 구성</td>
+      <td style="border: 1px solid #aeb8c2; padding: 9px;">물리적으로 가능한 상태들을 정리하고 탐색 범위를 제한</td>
+    </tr>
+  </tbody>
+</table>
