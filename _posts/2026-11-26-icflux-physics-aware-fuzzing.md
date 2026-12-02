@@ -24,34 +24,11 @@ tags: [ICS, Fuzzing, Fuzzer, Industrial Control Systems, 논문 리뷰]
 
 ---
 
-<div style="border: 1px solid #aeb8c2; overflow: hidden;">
-<table style="width: 100%; border-collapse: collapse; border: 1px solid #aeb8c2;">
-  <thead>
-    <tr style="background-color: #f2f5f8;">
-      <th style="border: 1px solid #aeb8c2; padding: 9px; text-align: center;"><strong>용어</strong></th>
-      <th style="border: 1px solid #aeb8c2; padding: 9px;"><strong>역할</strong></th>
-      <th style="border: 1px solid #aeb8c2; padding: 9px;"><strong>내용</strong></th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td style="border: 1px solid #aeb8c2; padding: 9px; text-align: center;"><strong>CDC</strong></td>
-      <td style="border: 1px solid #aeb8c2; padding: 9px;">인과관계 추출</td>
-      <td style="border: 1px solid #aeb8c2; padding: 9px;">명령을 바꾸면 어떤 물리적 변화가 발생하는지 파악</td>
-    </tr>
-    <tr>
-      <td style="border: 1px solid #aeb8c2; padding: 9px; text-align: center;"><strong>CEG</strong></td>
-      <td style="border: 1px solid #aeb8c2; padding: 9px;">인과관계 그래프 구성</td>
-      <td style="border: 1px solid #aeb8c2; padding: 9px;">위험 상태에 도달하기까지의 과정을 역으로 추적</td>
-    </tr>
-    <tr>
-      <td style="border: 1px solid #aeb8c2; padding: 9px; text-align: center;"><strong>CPSS</strong></td>
-      <td style="border: 1px solid #aeb8c2; padding: 9px;">탐색 공간 구성</td>
-      <td style="border: 1px solid #aeb8c2; padding: 9px;">물리적으로 가능한 상태들을 정리하고 탐색 범위를 제한</td>
-    </tr>
-  </tbody>
-</table>
-</div>
+| 용어 | 역할 | 내용 |
+|---|---|---|
+| **CDC** | 인과관계 추출 | 명령을 바꾸면 어떤 물리적 변화가 발생하는지 파악 |
+| **CEG** | 인과관계 그래프 구성 | 위험 상태에 도달하기까지의 과정을 역으로 추적 |
+| **CPSS** | 탐색 공간 구성 | 물리적으로 가능한 상태들을 정리하고 탐색 범위를 제한 |
 
 ## 3. 실험 결과와 성과
 &nbsp;&nbsp;연구진은 ICSFlux를 6개 산업 분야의 11개 제어 장치에 적용했다. 화학 공장, 수처리 시설, 담수화 시스템, 전력망, UAV(무인 항공기) 등을 테스트 환경으로 설정했다. <br>
