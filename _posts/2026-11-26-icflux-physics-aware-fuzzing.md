@@ -72,29 +72,13 @@ tags: [ICS, Fuzzing, Fuzzer, Industrial Control Systems, 논문 리뷰]
 &nbsp;&nbsp;만약 내가 연구나 프로젝트로 발전시킨다면 물탱크와 펌프를 가정한 간단한 제어 시스템을 통해 fuzzing을 해보고 싶다. 수위 센서와 펌프 제어 명령을 입력으로 설정하고 정상적인 동작 범위 안에서 센서값과 제어 명령을 조금씩 변경한다. 시간에 따른 수위 변화를 관찰하며 물리적으로 위험한 수위에 도달하는 입력 조합을 탐색한다. 또, 일반적인 무작위 퍼징과 물리적 제약 조건을 고려해 fuzzing한 결과를 비교해보고 싶다. 
 
 
+
 ## 6. 참고 자료
 
 <div style="border: 1px solid #d5deea; padding: 12px 14px; margin: 8px 0;">
-<table style="width: 100%; border-collapse: collapse;">
-  <thead>
-    <tr>
-      <th style="padding: 8px; text-align: left;">자료</th>
-      <th style="padding: 8px; text-align: left;">링크</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td style="padding: 8px;">Fuzzing the Physical Space: Physics-Aware Testing of Black-Box Industrial Control Systems</td>
-      <td style="padding: 8px;"><a href="https://doi.org/10.1109/SP63933.2026.00178">논문 링크</a></td>
-    </tr>
-    <tr>
-      <td style="padding: 8px;">What is SCADA?</td>
-      <td style="padding: 8px;"><a href="https://www.branif.com/perspectives/what-is-scada">자료 링크</a></td>
-    </tr>
-    <tr>
-      <td style="padding: 8px;">Fuzzing과 Fuzzer 알아보기</td>
-      <td style="padding: 8px;"><a href="https://bean-cmd418.github.io/bug-bounty/tech-docs/2026/12/02/fuzzing-and-fuzzer.html">블로그 글</a></td>
-    </tr>
-  </tbody>
-</table>
+<ul>
+<li><a href="https://doi.org/10.1109/SP63933.2026.00178">Fuzzing the Physical Space: Physics-Aware Testing of Black-Box Industrial Control Systems</a></li>
+<li><a href="https://www.branif.com/perspectives/what-is-scada">What is SCADA?</a></li>
+<li><a href="https://bean-cmd418.github.io/bug-bounty/tech-docs/2026/12/02/fuzzing-and-fuzzer.html">Fuzzing과 Fuzzer 알아보기</a></li>
+</ul>
 </div>
