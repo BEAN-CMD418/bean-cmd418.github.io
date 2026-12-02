@@ -13,7 +13,7 @@ tags: [ICS, Fuzzing, Industrial Control Systems]
 
 ## 2. 핵심 아이디어
 
-&nbsp;&nbsp;연구자들은 컨트롤러 내부를 확인하지 않고도 물리적 보안 취약점을 탐색할 수 있는 **ICFlux(Physics-Aware Fuzzing 체계)**를 제안했다. 여기서 **Fuzzing**이란 다양한 입력을 반복적으로 넣어 시스템의 예상하지 못한 동작이나 취약점을 찾아내는 테스트 기법이다. ICFlux는 탐색할 물리적 공간을 구성하고 위험 상태를 향해 탐색하는 순서로 나타난다. 자세한 순서는 다음과 같다.
+&nbsp;&nbsp;연구자들은 컨트롤러 내부를 확인하지 않고도 물리적 보안 취약점을 탐색할 수 있는 **ICFlux(Physics-Aware Fuzzing 체계)**를 제안했다. 여기서 **[Fuzzing](https://bean-cmd418.github.io/bug-bounty/tech-docs/2026/12/02/fuzzing-and-fuzzer.html)**이란 다양한 입력을 반복적으로 넣어 시스템의 예상하지 못한 동작이나 취약점을 찾아내는 테스트 기법이다. ICFlux는 탐색할 물리적 공간을 구성하고 위험 상태를 향해 탐색하는 순서로 나타난다. 자세한 순서는 다음과 같다.
 
 <p style="font-size: 16px; font-weight: bold; margin: 20px 0 8px;">(1) 인과관계 추출 (CDC)</p>
 
