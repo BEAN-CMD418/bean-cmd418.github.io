@@ -157,4 +157,69 @@
   });
 
   filterPosts();
+
+  // Click a post image to open it in a full-screen zoom viewer.
+  const postBody = document.querySelector(".post-article-body");
+  if (postBody) {
+    const zoomImages = Array.from(postBody.querySelectorAll("img"));
+    if (zoomImages.length) {
+      const lightbox = document.createElement("div");
+      lightbox.className = "image-lightbox";
+      lightbox.setAttribute("role", "dialog");
+      lightbox.setAttribute("aria-modal", "true");
+      lightbox.setAttribute("aria-label", "이미지 확대 보기");
+      lightbox.innerHTML = '<button class="image-lightbox-close" type="button" aria-label="이미지 닫기">&times;</button><img alt=""><div class="image-lightbox-caption"></div>';
+      document.body.appendChild(lightbox);
+
+      const enlarged = lightbox.querySelector("img");
+      const closeButton = lightbox.querySelector(".image-lightbox-close");
+      const caption = lightbox.querySelector(".image-lightbox-caption");
+      let previousFocus = null;
+
+      const closeLightbox = () => {
+        lightbox.classList.remove("is-open");
+        document.body.style.overflow = "";
+        if (previousFocus) previousFocus.focus();
+      };
+
+      zoomImages.forEach((image) => {
+        image.classList.add("post-image-zoom");
+        image.setAttribute("tabindex", "0");
+        image.setAttribute("role", "button");
+        image.setAttribute("aria-label", (image.alt || "이미지") + " 확대 보기");
+
+        const openLightbox = () => {
+          previousFocus = image;
+          enlarged.src = image.currentSrc || image.src;
+          enlarged.alt = image.alt || "";
+          caption.textContent = image.alt || "";
+          lightbox.classList.add("is-open");
+          document.body.style.overflow = "hidden";
+          closeButton.focus();
+        };
+
+        image.addEventListener("click", (event) => {
+          event.preventDefault();
+          openLightbox();
+        });
+        image.addEventListener("keydown", (event) => {
+          if (event.key === "Enter" || event.key === " ") {
+            event.preventDefault();
+            openLightbox();
+          }
+        });
+      });
+
+      closeButton.addEventListener("click", closeLightbox);
+      lightbox.addEventListener("click", (event) => {
+        if (event.target === lightbox) closeLightbox();
+      });
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape" && lightbox.classList.contains("is-open")) {
+          closeLightbox();
+        }
+      });
+    }
+  }
+
 })();
