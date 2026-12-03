@@ -986,6 +986,13 @@ html[lang^="ko"] .post-article-body h3 {
   .image-lightbox, .post-image-zoom { transition: none; }
 }
 
+
+/* Shorter header rows for the two driver-isolation tables in the CVE-2019-19363 post. */
+.post-article-body table.compact-table-header thead th {
+  padding-top: 6px;
+  padding-bottom: 6px;
+}
+
 /* Readable tables in blog posts. */
 .post-article-body table {
   width: 100%;
