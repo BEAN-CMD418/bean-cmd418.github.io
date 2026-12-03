@@ -989,6 +989,10 @@ html[lang^="ko"] .post-article-body h3 {
 
 /* Shorter header rows for the two driver-isolation tables in the CVE-2019-19363 post. */
 .post-article-body table.compact-table-header thead th {
+  padding-top: 4px;
+  padding-bottom: 4px;
+}
+.post-article-body table.compact-table-header tbody td {
   padding-top: 6px;
   padding-bottom: 6px;
 }
